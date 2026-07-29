@@ -1,0 +1,8 @@
+name: companion_timeline
+display_name: Companion Timeline
+desc: 为 AstrBot 陪伴角色提供连续状态、动态主动交流和可调整的未来计划
+short_desc: 让陪伴角色拥有连续时间线和自主交流节奏
+version: 1.0.0
+astrbot_version: ">=4.26.8,<5"
+author: F0Meowmeow
+repo: https://github.com/cxabc4/astrbot_plugin_companion_timeline

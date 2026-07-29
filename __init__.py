@@ -1,0 +1,1 @@
+"""AstrBot companion timeline plugin."""
